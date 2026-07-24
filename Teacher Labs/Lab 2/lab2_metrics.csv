@@ -1,0 +1,7 @@
+key,value
+mse,80.7
+rmse,8.98
+top_mi_feature,teacher_turnover_rate
+top_mi_score,0.1382
+top_perm_feature,teacher_turnover_rate
+top_perm_imp,18.9

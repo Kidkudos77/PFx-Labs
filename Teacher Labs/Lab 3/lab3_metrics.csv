@@ -1,0 +1,8 @@
+key,value
+warnings_before,1
+warnings_after,0
+rd_acc,0.7333
+rd_pre,0.375
+rd_rec,0.3462
+ga_gap,2.8
+ca_gap,2.0

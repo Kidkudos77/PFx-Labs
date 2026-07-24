@@ -1,0 +1,25 @@
+Teacher Labs — Lab 3: SDMX Compensation Reflection
+============================================================
+
+THE PROBLEM:
+Georgia reports average_teacher_salary as BASE pay only.
+California reports it as base + benefits + cost-of-living supplements.
+Comparing them raw ($53K GA vs $68K CA) is misleading —
+a CA teacher earning $68K in San Francisco has LESS purchasing
+power than a GA teacher earning $48K in rural South Georgia.
+
+SDMX PRINCIPLE:
+Standardize using a shared reference point.
+True_Purchasing_Power = salary / (cost_of_living * state_baseline)
+This normalizes salaries so they reflect what teachers can
+actually AFFORD, not just what the paycheck says.
+
+DISCUSSION QUESTIONS:
+1. If you only see raw salary, which state looks like it pays
+   teachers better? Does that change after adjustment?
+2. Why might rural teachers have high turnover even if their
+   raw salary looks 'reasonable'?
+3. Who gets hurt when policymakers compare raw salaries
+   across states without cost-of-living adjustment?
+
+[Group notes here]

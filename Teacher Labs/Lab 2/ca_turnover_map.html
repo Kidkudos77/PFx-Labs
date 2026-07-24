@@ -1,0 +1,30 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8">
+<title>California — Teacher Turnover Map</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<style>body{font-family:Arial,sans-serif;margin:0;background:#f4f6f8;}
+h2{text-align:center;color:#2c3e50;padding:16px 0 4px;}
+.sub{text-align:center;color:#666;font-size:.9em;margin-bottom:12px;}
+#map{height:450px;width:90%;margin:0 auto;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,.2);}
+.panel{max-width:800px;margin:20px auto;background:white;border-radius:8px;padding:20px;}
+table{border-collapse:collapse;width:100%;}th,td{border:1px solid #ddd;padding:8px;}
+th{background:#2c3e50;color:white;}tr:nth-child(even){background:#f9f9f9;}</style></head>
+<body><h2>California — Teacher Turnover & Student Achievement</h2>
+<p class="sub">Green = higher student scores. Red = lower scores. Click for details.</p>
+<div id="map"></div>
+<div class="panel"><table><tr><th>District</th><th>Avg Math</th><th>Avg Turnover</th><th>Avg Salary</th><th>Schools</th></tr>
+<tr><td><span style='background:#1f9a00;display:inline-block;width:14px;height:14px;border-radius:50%;'></span> Bay Area</td><td>74.3</td><td>13.8%</td><td>$62,510</td><td>61</td></tr><tr><td><span style='background:#1d9c00;display:inline-block;width:14px;height:14px;border-radius:50%;'></span> San Diego County</td><td>74.7</td><td>12.5%</td><td>$61,734</td><td>61</td></tr><tr><td><span style='background:#189f00;display:inline-block;width:14px;height:14px;border-radius:50%;'></span> Central Valley</td><td>75.5</td><td>12.6%</td><td>$63,783</td><td>65</td></tr><tr><td><span style='background:#15a200;display:inline-block;width:14px;height:14px;border-radius:50%;'></span> LA Metro</td><td>76.1</td><td>13.8%</td><td>$63,246</td><td>52</td></tr><tr><td><span style='background:#14a300;display:inline-block;width:14px;height:14px;border-radius:50%;'></span> Sacramento Region</td><td>76.3</td><td>13.4%</td><td>$60,169</td><td>61</td></tr></table></div>
+<script>var map=L.map('map').setView([36.5,-119.5],6);
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',
+{attribution:'© OpenStreetMap'}).addTo(map);
+L.circle([37.774,-122.419],{color:'#1f9a00',fillColor:'#1f9a00',fillOpacity:0.7,radius:27859,weight:2}).bindPopup("Bay Area<br><b>Avg Math: 74.3</b><br>Avg Turnover: 13.8%<br>Avg Salary: $62,510<br>Schools: 61").addTo(map);
+L.marker([37.774,-122.419]).bindPopup("Bay Area<br><b>Avg Math: 74.3</b><br>Avg Turnover: 13.8%<br>Avg Salary: $62,510<br>Schools: 61").addTo(map);
+L.circle([32.716,-117.161],{color:'#1d9c00',fillColor:'#1d9c00',fillOpacity:0.7,radius:28008,weight:2}).bindPopup("San Diego County<br><b>Avg Math: 74.7</b><br>Avg Turnover: 12.5%<br>Avg Salary: $61,734<br>Schools: 61").addTo(map);
+L.marker([32.716,-117.161]).bindPopup("San Diego County<br><b>Avg Math: 74.7</b><br>Avg Turnover: 12.5%<br>Avg Salary: $61,734<br>Schools: 61").addTo(map);
+L.circle([36.737,-119.787],{color:'#189f00',fillColor:'#189f00',fillOpacity:0.7,radius:28324,weight:2}).bindPopup("Central Valley<br><b>Avg Math: 75.5</b><br>Avg Turnover: 12.6%<br>Avg Salary: $63,783<br>Schools: 65").addTo(map);
+L.marker([36.737,-119.787]).bindPopup("Central Valley<br><b>Avg Math: 75.5</b><br>Avg Turnover: 12.6%<br>Avg Salary: $63,783<br>Schools: 65").addTo(map);
+L.circle([34.052,-118.243],{color:'#15a200',fillColor:'#15a200',fillOpacity:0.7,radius:28518,weight:2}).bindPopup("LA Metro<br><b>Avg Math: 76.1</b><br>Avg Turnover: 13.8%<br>Avg Salary: $63,246<br>Schools: 52").addTo(map);
+L.marker([34.052,-118.243]).bindPopup("LA Metro<br><b>Avg Math: 76.1</b><br>Avg Turnover: 13.8%<br>Avg Salary: $63,246<br>Schools: 52").addTo(map);
+L.circle([38.581,-121.494],{color:'#14a300',fillColor:'#14a300',fillOpacity:0.7,radius:28620,weight:2}).bindPopup("Sacramento Region<br><b>Avg Math: 76.3</b><br>Avg Turnover: 13.4%<br>Avg Salary: $60,169<br>Schools: 61").addTo(map);
+L.marker([38.581,-121.494]).bindPopup("Sacramento Region<br><b>Avg Math: 76.3</b><br>Avg Turnover: 13.4%<br>Avg Salary: $60,169<br>Schools: 61").addTo(map);
+</script></body></html>

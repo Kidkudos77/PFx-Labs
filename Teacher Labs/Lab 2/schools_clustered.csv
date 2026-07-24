@@ -1,0 +1,601 @@
+school_id,state,district,regional_cost_of_living,average_teacher_salary,rural_or_urban,years_experience_avg,student_teacher_ratio,teacher_turnover_rate,student_math_achievement,turnover_entropy,lat,lon,cluster
+CA0073,California,Sacramento Region,1.306,56653.0,suburban,5.8,15.6,0.2381,78.6,0.6365,38.581,-121.494,3
+GA0260,Georgia,South Georgia,0.896,41180.0,rural,6.3,27.8,0.1774,70.1,1.0114,31.2,-83.5,3
+GA0079,Georgia,South Georgia,0.915,44875.0,urban,10.3,16.7,0.1445,81.4,1.0114,31.2,-83.5,0
+GA0003,Georgia,Central Georgia,0.872,45449.0,suburban,12.6,20.5,0.0715,81.2,0.6931,32.54,-82.91,2
+GA0076,Georgia,Coastal Savannah,1.013,46401.0,suburban,8.3,17.3,0.1518,70.9,0.6365,32.083,-81.099,0
+CA0127,California,Central Valley,1.306,55337.0,suburban,13.0,19.5,0.21,80.4,0.4506,36.737,-119.787,2
+CA0174,California,Sacramento Region,1.113,53713.0,rural,7.2,22.3,0.0795,91.9,0.0,38.581,-121.494,2
+GA0211,Georgia,South Georgia,0.842,51173.0,suburban,6.7,23.4,0.0325,74.9,0.0,31.2,-83.5,0
+GA0096,Georgia,South Georgia,0.866,42800.0,rural,7.8,20.9,0.0581,76.4,0.6931,31.2,-83.5,0
+GA0110,Georgia,Coastal Savannah,0.709,41116.0,rural,11.8,24.6,0.0911,74.4,0.6931,32.083,-81.099,0
+CA0051,California,San Diego County,1.519,56115.0,rural,8.7,21.0,0.2724,59.5,0.6365,32.716,-117.161,3
+CA0297,California,Sacramento Region,1.153,48294.0,suburban,12.4,21.5,0.1407,80.1,1.0114,38.581,-121.494,2
+GA0066,Georgia,Central Georgia,0.925,52522.0,suburban,10.7,23.2,0.0541,72.1,0.6931,32.54,-82.91,0
+CA0133,California,Sacramento Region,1.207,53713.0,suburban,15.1,19.0,0.0772,97.0,1.0114,38.581,-121.494,2
+GA0067,Georgia,Coastal Savannah,0.883,46661.0,rural,7.6,26.8,0.1878,74.9,0.0,32.083,-81.099,3
+CA0196,California,Sacramento Region,1.22,63831.0,suburban,11.0,17.8,0.153,61.0,1.0114,38.581,-121.494,1
+CA0068,California,LA Metro,1.094,68323.0,urban,10.8,27.4,0.0974,72.1,0.6365,34.052,-118.243,1
+GA0147,Georgia,North Georgia,0.809,46208.0,urban,12.1,22.4,0.1095,69.8,0.0,34.296,-83.824,0
+GA0183,Georgia,Central Georgia,0.874,40633.0,urban,13.0,13.5,0.1257,88.0,0.8676,32.54,-82.91,2
+CA0273,California,Bay Area,1.452,57872.0,urban,9.0,17.1,0.1194,71.7,0.8676,37.774,-122.419,1
+GA0235,Georgia,Coastal Savannah,0.771,45759.0,suburban,10.6,18.8,0.1382,67.2,0.8676,32.083,-81.099,0
+CA0261,California,Central Valley,1.268,69244.0,urban,12.5,23.9,0.0503,80.3,0.4506,36.737,-119.787,2
+CA0193,California,San Diego County,1.32,56166.0,rural,4.2,30.6,0.2284,64.2,0.6365,32.716,-117.161,3
+CA0044,California,San Diego County,1.289,52937.0,suburban,8.9,18.3,0.2286,70.3,1.0114,32.716,-117.161,3
+CA0220,California,Sacramento Region,1.028,44637.0,suburban,10.6,19.3,0.1646,69.7,0.6365,38.581,-121.494,3
+GA0091,Georgia,Coastal Savannah,1.018,53713.0,urban,14.3,23.0,0.1266,70.7,0.6365,32.083,-81.099,1
+GA0197,Georgia,Coastal Savannah,1.041,49022.0,suburban,7.2,14.7,0.1317,83.7,1.0114,32.083,-81.099,0
+CA0053,California,Central Valley,1.171,77955.0,suburban,6.4,22.3,0.0879,80.6,0.6365,36.737,-119.787,1
+CA0276,California,Bay Area,1.483,53713.0,urban,20.9,18.3,0.1478,82.8,0.6365,37.774,-122.419,2
+GA0036,Georgia,Metro Atlanta,0.798,41474.0,rural,2.6,24.3,0.1855,85.5,1.0114,33.749,-84.388,3
+GA0297,Georgia,Metro Atlanta,0.818,47024.0,suburban,11.0,16.9,0.0615,76.8,0.6365,33.749,-84.388,0
+CA0007,California,San Diego County,1.266,62652.0,suburban,14.1,19.7,0.1171,64.2,1.0114,32.716,-117.161,1
+GA0165,Georgia,North Georgia,0.82,43551.0,rural,9.7,19.9,0.341,60.8,0.6365,34.296,-83.824,3
+CA0189,California,Central Valley,1.114,63847.0,suburban,11.6,15.0,0.087,76.3,0.6365,36.737,-119.787,1
+GA0072,Georgia,Metro Atlanta,1.052,44991.0,rural,6.5,19.6,0.1154,82.2,0.8676,33.749,-84.388,0
+CA0235,California,LA Metro,1.121,81454.0,urban,13.4,22.8,0.0667,69.5,0.6931,34.052,-118.243,1
+GA0213,Georgia,North Georgia,1.005,40568.0,rural,6.0,20.2,0.1531,68.2,1.3297,34.296,-83.824,3
+GA0055,Georgia,Coastal Savannah,0.919,58824.0,urban,10.0,21.5,0.0491,72.0,0.6931,32.083,-81.099,1
+GA0287,Georgia,Coastal Savannah,0.812,53713.0,suburban,8.9,17.3,0.1201,66.4,1.0114,32.083,-81.099,0
+GA0029,Georgia,Coastal Savannah,0.972,55921.0,urban,14.8,18.8,0.0691,75.2,0.6931,32.083,-81.099,2
+CA0279,California,Sacramento Region,1.42,47414.0,rural,9.1,19.1,0.2235,66.8,1.0114,38.581,-121.494,3
+CA0014,California,Central Valley,1.17,61040.0,suburban,14.9,15.7,0.0419,87.2,0.8676,36.737,-119.787,2
+CA0241,California,Sacramento Region,1.486,51297.0,suburban,8.9,22.4,0.2739,79.5,1.2425,38.581,-121.494,3
+CA0066,California,Central Valley,1.18,52866.0,rural,6.0,21.3,0.1446,58.5,0.8676,36.737,-119.787,3
+CA0093,California,Central Valley,1.342,63073.0,suburban,14.7,20.2,0.0901,63.4,0.6365,36.737,-119.787,1
+CA0292,California,Sacramento Region,1.344,59365.0,urban,11.7,20.6,0.1154,83.3,0.6365,38.581,-121.494,2
+CA0130,California,Central Valley,1.238,69104.0,urban,8.4,25.6,0.2226,61.4,1.0114,36.737,-119.787,3
+GA0050,Georgia,North Georgia,0.775,48848.0,rural,3.0,21.7,0.0444,65.3,0.4506,34.296,-83.824,0
+CA0094,California,Bay Area,1.379,72407.0,urban,11.9,18.2,0.0987,63.0,0.4506,37.774,-122.419,1
+CA0010,California,Central Valley,1.422,65365.0,suburban,9.7,21.0,0.1233,89.3,0.8676,36.737,-119.787,2
+GA0135,Georgia,Central Georgia,1.033,44347.0,suburban,8.9,11.5,0.1788,70.8,0.8676,32.54,-82.91,3
+CA0001,California,San Diego County,1.327,72812.0,suburban,13.0,18.9,0.0619,68.7,0.4506,32.716,-117.161,1
+CA0246,California,Sacramento Region,1.213,55174.0,suburban,14.5,17.4,0.0443,80.4,0.6365,38.581,-121.494,2
+CA0254,California,Sacramento Region,1.251,71305.0,urban,15.2,18.1,0.0568,84.3,0.6365,38.581,-121.494,2
+CA0121,California,Central Valley,1.42,67002.0,suburban,11.9,18.4,0.1803,81.8,1.2425,36.737,-119.787,1
+CA0285,California,Bay Area,1.34,67154.0,rural,5.9,26.8,0.1657,58.3,1.0114,37.774,-122.419,1
+GA0016,Georgia,Coastal Savannah,0.905,39034.0,rural,10.7,22.0,0.1169,66.5,0.0,32.083,-81.099,0
+GA0199,Georgia,Coastal Savannah,0.957,47666.0,rural,4.1,23.0,0.075,69.8,0.0,32.083,-81.099,0
+GA0264,Georgia,Metro Atlanta,1.055,49509.0,suburban,17.6,23.5,0.0396,76.8,0.6365,33.749,-84.388,2
+GA0025,Georgia,South Georgia,0.838,39128.0,rural,6.9,19.6,0.0827,70.5,1.0114,31.2,-83.5,0
+CA0098,California,San Diego County,1.597,70615.0,suburban,14.2,17.4,0.0666,82.6,1.0114,32.716,-117.161,2
+GA0184,Georgia,South Georgia,0.837,41787.0,suburban,12.9,28.2,0.0777,91.7,1.0986,31.2,-83.5,2
+GA0159,Georgia,Metro Atlanta,0.888,54932.0,suburban,12.0,20.5,0.0341,88.4,0.6931,33.749,-84.388,2
+GA0237,Georgia,Coastal Savannah,0.916,48217.0,urban,12.1,21.2,0.0878,79.0,1.0114,32.083,-81.099,0
+CA0284,California,LA Metro,1.401,70647.0,urban,15.7,14.6,0.107,89.4,1.0986,34.052,-118.243,2
+GA0190,Georgia,Coastal Savannah,0.913,64499.0,suburban,14.7,20.8,0.046,83.5,0.4506,32.083,-81.099,2
+GA0295,Georgia,Coastal Savannah,0.913,37321.0,rural,1.6,17.3,0.1934,76.4,0.8676,32.083,-81.099,3
+CA0026,California,LA Metro,1.309,53713.0,suburban,11.9,19.1,0.0956,76.7,0.4506,34.052,-118.243,2
+GA0202,Georgia,Metro Atlanta,0.784,50198.0,suburban,11.2,19.3,0.1106,63.8,0.8676,33.749,-84.388,0
+GA0271,Georgia,South Georgia,0.834,42344.0,suburban,3.5,14.1,0.1158,67.9,0.6365,31.2,-83.5,0
+GA0163,Georgia,Metro Atlanta,0.741,49468.0,suburban,4.5,23.9,0.1463,83.4,1.0114,33.749,-84.388,0
+CA0140,California,San Diego County,1.171,52758.0,rural,3.3,21.2,0.2245,72.2,1.0114,32.716,-117.161,3
+GA0046,Georgia,North Georgia,0.775,38407.0,rural,4.6,25.1,0.1252,78.9,0.6931,34.296,-83.824,0
+CA0178,California,Bay Area,1.208,70254.0,urban,10.5,25.6,0.0525,59.0,0.4506,37.774,-122.419,1
+GA0201,Georgia,Metro Atlanta,1.011,46777.0,suburban,10.9,19.5,0.0746,65.1,0.4506,33.749,-84.388,0
+CA0187,California,LA Metro,1.437,62814.0,urban,14.9,27.8,0.168,68.8,0.8676,34.052,-118.243,1
+CA0159,California,San Diego County,1.138,60903.0,urban,7.3,14.7,0.15,75.8,1.0114,32.716,-117.161,1
+GA0193,Georgia,Central Georgia,0.885,47664.0,suburban,11.2,18.4,0.11,71.9,1.2425,32.54,-82.91,0
+GA0134,Georgia,Metro Atlanta,0.868,50807.0,suburban,15.3,28.7,0.0846,79.0,0.0,33.749,-84.388,2
+GA0022,Georgia,North Georgia,0.905,55096.0,urban,12.3,25.4,0.0949,76.8,0.6931,34.296,-83.824,2
+GA0203,Georgia,Coastal Savannah,0.742,43509.0,suburban,6.4,21.3,0.0681,75.1,0.6931,32.083,-81.099,0
+GA0191,Georgia,Coastal Savannah,0.853,46736.0,rural,12.5,24.6,0.1371,75.1,0.4506,32.083,-81.099,0
+CA0274,California,Sacramento Region,1.077,56863.0,suburban,10.7,16.5,0.0793,89.5,0.6365,38.581,-121.494,2
+CA0092,California,LA Metro,1.277,56632.0,rural,12.9,19.3,0.2511,83.5,1.3297,34.052,-118.243,3
+GA0056,Georgia,Metro Atlanta,0.867,49327.0,suburban,12.1,15.7,0.0752,82.1,0.4506,33.749,-84.388,2
+GA0262,Georgia,Coastal Savannah,0.857,42823.0,suburban,8.9,12.7,0.0622,73.7,0.6931,32.083,-81.099,0
+GA0188,Georgia,South Georgia,0.762,43796.0,rural,14.2,26.0,0.0748,81.8,0.6365,31.2,-83.5,2
+GA0293,Georgia,North Georgia,0.895,35993.0,suburban,10.0,16.6,0.0688,84.5,0.4506,34.296,-83.824,0
+GA0164,Georgia,Coastal Savannah,0.804,53153.0,suburban,11.7,19.2,0.0995,66.5,0.6365,32.083,-81.099,1
+CA0003,California,San Diego County,1.296,53713.0,urban,14.2,25.3,0.0445,70.3,0.0,32.716,-117.161,2
+GA0186,Georgia,South Georgia,0.833,51636.0,suburban,14.1,23.4,0.0729,79.4,0.4506,31.2,-83.5,2
+CA0141,California,Central Valley,1.47,66496.0,suburban,12.9,16.5,0.1166,76.1,0.6365,36.737,-119.787,1
+GA0108,Georgia,South Georgia,0.763,51789.0,suburban,8.3,16.4,0.1438,70.7,0.6931,31.2,-83.5,0
+GA0005,Georgia,Coastal Savannah,0.871,48945.0,suburban,11.3,13.8,0.0978,78.7,1.0114,32.083,-81.099,0
+GA0180,Georgia,Coastal Savannah,0.845,42281.0,rural,11.3,24.2,0.0741,77.9,0.0,32.083,-81.099,0
+GA0176,Georgia,Central Georgia,0.715,50123.0,rural,5.4,21.9,0.0402,74.1,0.6931,32.54,-82.91,0
+CA0150,California,San Diego County,1.264,57021.0,suburban,7.1,17.8,0.2461,79.3,0.8676,32.716,-117.161,3
+GA0236,Georgia,Coastal Savannah,0.836,40015.0,rural,7.1,26.1,0.2426,73.0,1.0114,32.083,-81.099,3
+GA0196,Georgia,North Georgia,0.782,41857.0,rural,7.8,24.4,0.0923,74.4,0.6931,34.296,-83.824,0
+CA0272,California,Bay Area,1.227,80107.0,rural,3.7,17.3,0.0989,81.8,0.6365,37.774,-122.419,1
+GA0200,Georgia,Metro Atlanta,1.065,52464.0,suburban,10.1,20.8,0.1253,76.4,0.6365,33.749,-84.388,0
+GA0087,Georgia,Central Georgia,0.908,55150.0,urban,13.5,14.2,0.1155,79.2,1.0114,32.54,-82.91,2
+CA0228,California,LA Metro,1.101,61385.0,urban,17.6,28.2,0.0386,77.5,0.8676,34.052,-118.243,2
+GA0270,Georgia,North Georgia,1.033,44819.0,suburban,10.5,18.6,0.1233,79.7,1.0986,34.296,-83.824,0
+CA0086,California,Bay Area,1.433,68963.0,rural,5.2,24.9,0.0797,74.6,0.6365,37.774,-122.419,1
+CA0028,California,Bay Area,1.318,64594.0,urban,4.9,21.7,0.1162,74.3,0.4506,37.774,-122.419,1
+GA0290,Georgia,Metro Atlanta,0.928,41889.0,rural,7.8,23.8,0.1309,86.5,0.6365,33.749,-84.388,0
+GA0228,Georgia,South Georgia,0.817,57118.0,urban,11.0,12.7,0.1085,62.3,0.4506,31.2,-83.5,1
+CA0049,California,LA Metro,1.377,74735.0,urban,16.4,18.9,0.1538,71.3,1.0114,34.052,-118.243,1
+CA0225,California,Sacramento Region,1.339,63282.0,urban,11.0,19.7,0.0562,83.6,0.4506,38.581,-121.494,2
+GA0101,Georgia,Coastal Savannah,0.966,58302.0,urban,16.3,22.0,0.0785,85.9,1.0114,32.083,-81.099,2
+CA0047,California,Bay Area,1.281,61514.0,suburban,6.3,18.9,0.0896,74.8,1.0114,37.774,-122.419,1
+GA0229,Georgia,Metro Atlanta,0.911,45429.0,suburban,12.2,13.3,0.0329,78.2,0.0,33.749,-84.388,0
+CA0263,California,LA Metro,1.361,46176.0,suburban,10.7,15.5,0.1525,65.2,0.8676,34.052,-118.243,3
+CA0265,California,Bay Area,1.114,65034.0,urban,14.1,21.7,0.0543,89.1,0.6365,37.774,-122.419,2
+GA0219,Georgia,South Georgia,0.875,40783.0,suburban,8.1,13.7,0.0722,73.7,0.8676,31.2,-83.5,0
+CA0124,California,LA Metro,1.069,53302.0,suburban,10.3,17.7,0.1625,76.4,0.8676,34.052,-118.243,0
+GA0019,Georgia,Metro Atlanta,1.03,41328.0,rural,6.4,17.3,0.0849,76.8,1.0114,33.749,-84.388,0
+GA0300,Georgia,North Georgia,0.848,51234.0,suburban,11.9,20.4,0.1206,76.7,0.6365,34.296,-83.824,0
+CA0206,California,Central Valley,1.168,52805.0,rural,8.6,31.1,0.2276,67.2,1.0986,36.737,-119.787,3
+GA0299,Georgia,Coastal Savannah,0.757,43713.0,rural,10.5,21.5,0.1214,73.6,0.6365,32.083,-81.099,0
+CA0100,California,San Diego County,1.224,56645.0,urban,18.8,20.3,0.1071,72.9,0.6365,32.716,-117.161,2
+GA0068,Georgia,Central Georgia,0.879,46244.0,rural,9.2,19.0,0.228,64.4,1.2425,32.54,-82.91,3
+CA0221,California,San Diego County,1.17,64641.0,suburban,11.5,20.6,0.1642,71.8,0.6365,32.716,-117.161,1
+GA0057,Georgia,Metro Atlanta,0.921,52290.0,suburban,13.0,16.2,0.0974,76.2,1.0114,33.749,-84.388,2
+CA0025,California,LA Metro,1.43,56979.0,suburban,11.4,14.3,0.1752,69.1,1.0114,34.052,-118.243,1
+GA0112,Georgia,North Georgia,0.82,49465.0,suburban,9.0,17.3,0.0636,83.8,0.6365,34.296,-83.824,0
+GA0026,Georgia,North Georgia,0.824,53713.0,suburban,5.7,17.4,0.0762,63.0,0.6365,34.296,-83.824,0
+CA0172,California,Sacramento Region,1.248,53713.0,urban,14.7,18.8,0.1594,59.9,1.3297,38.581,-121.494,1
+CA0184,California,Central Valley,1.202,59548.0,rural,8.7,22.5,0.1897,71.8,1.0114,36.737,-119.787,3
+GA0033,Georgia,Coastal Savannah,0.878,47389.0,suburban,6.2,12.5,0.0458,61.4,0.6365,32.083,-81.099,0
+CA0299,California,San Diego County,1.291,78183.0,urban,13.0,20.3,0.0915,73.1,0.8676,32.716,-117.161,1
+GA0247,Georgia,South Georgia,0.943,37345.0,rural,8.8,25.5,0.2341,73.2,1.0114,31.2,-83.5,3
+CA0088,California,Bay Area,1.405,70441.0,suburban,9.9,22.2,0.1104,87.7,1.0114,37.774,-122.419,2
+CA0033,California,LA Metro,1.072,60302.0,urban,13.8,18.4,0.0532,76.3,0.6931,34.052,-118.243,2
+CA0157,California,Sacramento Region,1.361,52874.0,suburban,9.6,14.1,0.1442,72.2,1.0114,38.581,-121.494,0
+GA0122,Georgia,South Georgia,0.978,53713.0,suburban,11.1,18.6,0.1269,73.4,1.0986,31.2,-83.5,0
+GA0082,Georgia,Coastal Savannah,0.998,61039.0,urban,11.7,15.5,0.079,74.1,1.0986,32.083,-81.099,1
+GA0012,Georgia,Metro Atlanta,0.9,39722.0,rural,7.8,23.0,0.0494,66.7,0.8676,33.749,-84.388,0
+CA0143,California,LA Metro,1.203,59647.0,rural,10.7,18.2,0.1399,69.5,0.6365,34.052,-118.243,1
+GA0060,Georgia,Metro Atlanta,1.035,39226.0,suburban,10.9,10.3,0.1932,76.5,1.0114,33.749,-84.388,3
+CA0176,California,San Diego County,1.168,58746.0,rural,5.9,27.4,0.1102,77.8,0.6931,32.716,-117.161,0
+GA0232,Georgia,South Georgia,0.764,41866.0,rural,3.4,22.7,0.1248,59.4,1.0114,31.2,-83.5,3
+GA0256,Georgia,South Georgia,0.91,44778.0,rural,3.1,12.9,0.1376,85.4,1.0986,31.2,-83.5,0
+GA0234,Georgia,Metro Atlanta,0.855,39953.0,rural,4.9,21.5,0.1443,68.7,1.0114,33.749,-84.388,0
+CA0067,California,LA Metro,1.515,69338.0,suburban,9.4,18.3,0.0731,89.2,1.0114,34.052,-118.243,2
+GA0097,Georgia,South Georgia,0.857,44158.0,suburban,10.7,10.8,0.0503,88.9,1.0114,31.2,-83.5,2
+CA0240,California,Bay Area,1.368,58389.0,urban,14.2,16.5,0.2303,83.1,0.6365,37.774,-122.419,2
+GA0174,Georgia,North Georgia,0.849,54423.0,urban,14.2,24.9,0.1003,77.4,0.4506,34.296,-83.824,2
+CA0282,California,Sacramento Region,1.239,59073.0,rural,4.7,24.5,0.2167,76.1,1.3297,38.581,-121.494,3
+CA0237,California,Bay Area,1.333,61937.0,urban,10.1,21.3,0.203,73.8,0.6931,37.774,-122.419,1
+CA0102,California,Bay Area,1.369,74795.0,urban,11.6,16.9,0.1251,68.6,1.0114,37.774,-122.419,1
+CA0223,California,Sacramento Region,1.167,54232.0,rural,4.5,23.0,0.2231,68.7,1.0114,38.581,-121.494,3
+GA0115,Georgia,Metro Atlanta,1.039,43266.0,rural,5.5,19.4,0.1833,71.8,1.0114,33.749,-84.388,3
+CA0213,California,LA Metro,1.239,57812.0,suburban,9.5,17.9,0.211,67.8,1.0114,34.052,-118.243,3
+CA0192,California,San Diego County,1.33,53713.0,suburban,15.3,14.0,0.1473,60.7,1.0114,32.716,-117.161,1
+GA0149,Georgia,Coastal Savannah,0.797,50249.0,urban,12.0,21.4,0.0731,96.3,1.0114,32.083,-81.099,2
+CA0226,California,Bay Area,1.515,62941.0,rural,8.7,25.4,0.1633,99.3,1.0114,37.774,-122.419,2
+CA0057,California,Central Valley,1.159,55134.0,rural,9.1,19.3,0.2094,68.0,0.6365,36.737,-119.787,3
+CA0072,California,Bay Area,1.215,54860.0,rural,6.0,22.6,0.2658,73.3,1.0114,37.774,-122.419,3
+CA0158,California,LA Metro,1.08,66736.0,suburban,12.4,15.0,0.1235,75.9,1.3297,34.052,-118.243,1
+CA0296,California,Sacramento Region,1.381,68154.0,urban,9.2,16.7,0.1029,78.0,1.0114,38.581,-121.494,1
+CA0064,California,LA Metro,1.265,62990.0,suburban,10.7,20.1,0.1522,78.5,1.0114,34.052,-118.243,1
+GA0088,Georgia,South Georgia,0.82,39602.0,rural,4.8,20.4,0.1153,69.5,0.6365,31.2,-83.5,0
+CA0234,California,Sacramento Region,1.157,39075.0,rural,4.3,12.1,0.2035,70.7,1.0114,38.581,-121.494,3
+CA0224,California,Sacramento Region,1.366,65109.0,suburban,11.9,18.5,0.1237,60.4,0.6931,38.581,-121.494,1
+GA0018,Georgia,North Georgia,0.907,56708.0,urban,12.5,24.0,0.1186,75.0,0.6365,34.296,-83.824,1
+GA0035,Georgia,Central Georgia,1.024,48120.0,rural,4.4,20.4,0.2035,83.3,0.8676,32.54,-82.91,3
+CA0122,California,Bay Area,1.084,54546.0,rural,9.5,19.7,0.2059,64.4,0.8676,37.774,-122.419,3
+GA0154,Georgia,Metro Atlanta,0.883,40109.0,suburban,14.8,19.3,0.0587,81.9,0.6931,33.749,-84.388,2
+GA0261,Georgia,Metro Atlanta,0.834,56344.0,urban,7.7,18.6,0.1037,74.5,1.0114,33.749,-84.388,0
+CA0105,California,Sacramento Region,1.404,52782.0,suburban,12.6,16.2,0.145,66.7,0.6365,38.581,-121.494,1
+CA0244,California,San Diego County,1.369,58146.0,urban,14.0,20.2,0.1082,87.4,0.0,32.716,-117.161,2
+GA0192,Georgia,Metro Atlanta,0.733,37537.0,rural,6.2,23.2,0.2225,71.3,1.0986,33.749,-84.388,3
+CA0183,California,San Diego County,1.258,78076.0,urban,13.3,14.8,0.0577,64.5,1.0114,32.716,-117.161,1
+GA0063,Georgia,South Georgia,0.96,50432.0,urban,15.0,15.7,0.0542,84.0,0.6365,31.2,-83.5,2
+GA0121,Georgia,Metro Atlanta,0.923,31662.0,rural,8.9,22.8,0.2135,80.1,1.3297,33.749,-84.388,3
+CA0149,California,San Diego County,1.195,70243.0,urban,8.3,19.5,0.0981,77.3,1.0114,32.716,-117.161,1
+CA0211,California,Bay Area,1.245,54550.0,suburban,13.7,10.2,0.1477,52.3,1.0114,37.774,-122.419,1
+GA0070,Georgia,Coastal Savannah,0.981,32490.0,rural,5.9,18.4,0.3097,56.9,0.6365,32.083,-81.099,3
+CA0288,California,San Diego County,1.049,49448.0,rural,5.7,21.0,0.179,72.5,1.0114,32.716,-117.161,3
+GA0075,Georgia,North Georgia,0.832,39011.0,suburban,10.8,11.9,0.0421,79.8,0.8676,34.296,-83.824,0
+GA0215,Georgia,North Georgia,0.923,44011.0,suburban,12.1,15.1,0.1373,70.3,1.0114,34.296,-83.824,0
+GA0040,Georgia,Central Georgia,0.844,51472.0,urban,21.6,18.3,0.054,79.5,0.0,32.54,-82.91,2
+CA0169,California,Central Valley,1.432,65832.0,urban,7.9,18.9,0.1128,79.1,1.0114,36.737,-119.787,1
+CA0032,California,Central Valley,1.329,64824.0,urban,12.6,16.5,0.0969,84.1,1.0114,36.737,-119.787,2
+CA0267,California,Central Valley,1.28,63535.0,suburban,8.8,23.2,0.0815,76.3,0.8676,36.737,-119.787,1
+CA0180,California,Sacramento Region,0.976,69485.0,urban,14.7,15.1,0.0516,95.0,0.6931,38.581,-121.494,2
+GA0058,Georgia,Coastal Savannah,0.777,60825.0,urban,11.8,25.8,0.0321,87.8,0.8676,32.083,-81.099,2
+CA0125,California,Bay Area,1.47,67879.0,rural,7.0,21.7,0.135,72.6,0.6365,37.774,-122.419,1
+CA0231,California,Bay Area,1.229,70408.0,suburban,10.3,19.6,0.0733,73.5,0.6365,37.774,-122.419,1
+GA0216,Georgia,North Georgia,1.015,49628.0,rural,9.3,18.8,0.1369,70.4,0.6365,34.296,-83.824,0
+GA0004,Georgia,Coastal Savannah,1.017,38690.0,rural,8.1,28.0,0.1587,70.7,0.6365,32.083,-81.099,0
+CA0101,California,Bay Area,1.171,48996.0,urban,12.1,15.7,0.1951,78.8,1.0114,37.774,-122.419,3
+GA0080,Georgia,Central Georgia,0.859,52593.0,urban,14.9,20.3,0.0847,73.3,0.6931,32.54,-82.91,2
+GA0041,Georgia,Central Georgia,0.919,39354.0,suburban,7.4,17.9,0.1066,74.3,0.6365,32.54,-82.91,0
+CA0170,California,San Diego County,1.178,56501.0,suburban,9.7,21.9,0.2228,59.0,1.2425,32.716,-117.161,3
+CA0111,California,Central Valley,1.418,77031.0,urban,14.4,22.7,0.058,73.6,0.6931,36.737,-119.787,1
+CA0162,California,Central Valley,1.472,52975.0,rural,5.2,24.6,0.2528,62.3,1.0986,36.737,-119.787,3
+CA0112,California,Bay Area,1.326,62007.0,rural,8.6,23.2,0.2276,79.9,0.6365,37.774,-122.419,3
+CA0087,California,Sacramento Region,1.265,60164.0,urban,11.9,18.3,0.1394,89.6,1.0114,38.581,-121.494,2
+CA0256,California,Bay Area,1.203,53924.0,suburban,9.3,27.5,0.1258,60.7,0.8676,37.774,-122.419,1
+CA0135,California,Central Valley,1.051,55476.0,suburban,15.8,18.8,0.0775,85.4,0.6931,36.737,-119.787,2
+GA0258,Georgia,South Georgia,0.74,38736.0,suburban,10.7,15.8,0.1305,59.1,0.4506,31.2,-83.5,0
+GA0113,Georgia,South Georgia,0.891,42678.0,suburban,10.7,20.1,0.0664,95.8,1.0114,31.2,-83.5,2
+CA0154,California,Bay Area,1.178,50447.0,suburban,7.9,17.5,0.0682,85.5,0.8676,37.774,-122.419,0
+CA0061,California,Sacramento Region,1.259,75340.0,urban,7.9,16.8,0.1414,89.7,0.6365,38.581,-121.494,1
+CA0270,California,LA Metro,1.437,63828.0,suburban,14.0,24.7,0.1058,83.6,1.0114,34.052,-118.243,2
+GA0069,Georgia,Central Georgia,0.809,47000.0,rural,8.6,19.9,0.177,53.5,0.8676,32.54,-82.91,3
+CA0074,California,San Diego County,1.401,62890.0,suburban,10.5,17.4,0.0366,69.3,1.0114,32.716,-117.161,1
+GA0221,Georgia,Coastal Savannah,1.031,55896.0,suburban,15.5,21.0,0.0602,93.5,0.6931,32.083,-81.099,2
+CA0266,California,Central Valley,1.429,55994.0,rural,9.8,25.3,0.1236,91.6,0.4506,36.737,-119.787,2
+CA0138,California,Central Valley,1.066,53713.0,rural,10.7,25.1,0.1206,79.2,1.0114,36.737,-119.787,0
+GA0161,Georgia,Central Georgia,1.002,50936.0,rural,6.2,20.0,0.1259,81.2,0.8676,32.54,-82.91,0
+CA0048,California,Central Valley,1.185,61386.0,urban,11.9,23.0,0.1255,73.0,0.6931,36.737,-119.787,1
+GA0194,Georgia,Metro Atlanta,0.88,48332.0,rural,9.3,20.0,0.0337,61.3,0.4506,33.749,-84.388,0
+GA0160,Georgia,Central Georgia,0.858,48327.0,urban,11.2,20.1,0.1169,71.1,0.6365,32.54,-82.91,0
+CA0245,California,Central Valley,1.395,64110.0,urban,18.8,23.0,0.2051,70.4,1.2425,36.737,-119.787,1
+CA0168,California,LA Metro,1.187,63194.0,suburban,12.9,17.1,0.0618,92.8,0.6931,34.052,-118.243,2
+GA0049,Georgia,Metro Atlanta,0.897,41344.0,suburban,7.2,15.1,0.1011,72.9,0.6931,33.749,-84.388,0
+GA0273,Georgia,Coastal Savannah,0.953,40622.0,suburban,6.3,11.3,0.0892,76.9,0.6931,32.083,-81.099,0
+CA0232,California,Bay Area,1.264,72648.0,urban,14.0,20.4,0.2156,67.2,0.8676,37.774,-122.419,1
+CA0230,California,Sacramento Region,1.153,62437.0,urban,12.3,21.2,0.0579,79.1,0.8676,38.581,-121.494,2
+CA0119,California,Sacramento Region,1.233,64177.0,suburban,11.6,20.2,0.1202,76.6,1.0114,38.581,-121.494,1
+GA0223,Georgia,Metro Atlanta,1.028,40788.0,suburban,8.2,19.7,0.1617,83.1,1.3297,33.749,-84.388,0
+GA0169,Georgia,Metro Atlanta,1.059,49154.0,urban,12.7,18.7,0.0592,76.9,0.6365,33.749,-84.388,2
+GA0001,Georgia,Metro Atlanta,0.973,41071.0,rural,9.1,14.2,0.1916,81.1,1.2425,33.749,-84.388,3
+GA0212,Georgia,Coastal Savannah,0.938,50240.0,suburban,12.3,24.0,0.0818,78.3,0.6931,32.083,-81.099,2
+GA0132,Georgia,Central Georgia,0.9,45730.0,rural,7.1,24.9,0.1172,78.4,1.0114,32.54,-82.91,0
+CA0203,California,Central Valley,1.086,51337.0,rural,3.0,25.7,0.1326,74.8,0.6365,36.737,-119.787,0
+GA0104,Georgia,Central Georgia,0.997,39932.0,rural,11.1,23.1,0.1102,82.3,1.0114,32.54,-82.91,0
+GA0198,Georgia,North Georgia,0.859,37870.0,rural,11.1,16.7,0.0538,76.8,0.4506,34.296,-83.824,0
+CA0294,California,Central Valley,1.333,72077.0,suburban,10.4,22.5,0.2266,77.5,1.0114,36.737,-119.787,1
+GA0255,Georgia,Coastal Savannah,0.761,49879.0,suburban,16.0,18.9,0.0849,84.7,0.6365,32.083,-81.099,2
+CA0077,California,LA Metro,1.494,60956.0,suburban,8.8,16.3,0.1153,70.4,1.0114,34.052,-118.243,1
+CA0042,California,San Diego County,1.34,54238.0,suburban,8.8,17.2,0.1759,68.8,1.3297,32.716,-117.161,3
+GA0023,Georgia,South Georgia,0.913,38234.0,rural,8.3,28.8,0.1325,78.1,1.2425,31.2,-83.5,0
+CA0108,California,Central Valley,1.526,65020.0,urban,18.1,17.0,0.0847,81.6,1.0114,36.737,-119.787,2
+GA0010,Georgia,North Georgia,0.887,35168.0,rural,10.4,23.2,0.172,67.9,0.8676,34.296,-83.824,3
+CA0083,California,Central Valley,1.071,64243.0,urban,16.6,16.1,0.0669,78.2,0.8676,36.737,-119.787,2
+CA0039,California,San Diego County,1.048,57946.0,rural,9.8,22.2,0.0739,68.0,1.0114,32.716,-117.161,1
+CA0153,California,San Diego County,1.227,61030.0,urban,10.6,21.8,0.1726,76.5,1.0114,32.716,-117.161,1
+GA0103,Georgia,North Georgia,0.936,47848.0,urban,10.7,20.4,0.1182,74.1,0.8676,34.296,-83.824,0
+GA0242,Georgia,Coastal Savannah,0.919,40368.0,rural,7.6,23.8,0.2431,70.4,1.0114,32.083,-81.099,3
+CA0295,California,Central Valley,1.091,52248.0,suburban,12.7,11.3,0.0454,77.8,0.0,36.737,-119.787,2
+GA0074,Georgia,Coastal Savannah,0.917,50001.0,urban,10.7,20.7,0.1174,75.8,0.4506,32.083,-81.099,0
+GA0127,Georgia,Central Georgia,0.913,40642.0,urban,13.2,19.5,0.192,81.5,1.0114,32.54,-82.91,0
+GA0178,Georgia,North Georgia,0.844,40608.0,suburban,11.5,23.9,0.1098,54.9,0.6365,34.296,-83.824,0
+GA0106,Georgia,South Georgia,0.817,41638.0,suburban,15.5,19.6,0.0708,96.9,0.4506,31.2,-83.5,2
+GA0291,Georgia,Coastal Savannah,0.829,35447.0,rural,6.6,24.1,0.2377,64.4,1.0114,32.083,-81.099,3
+GA0278,Georgia,North Georgia,0.841,40531.0,rural,9.5,17.1,0.1232,89.4,1.0114,34.296,-83.824,0
+CA0208,California,Bay Area,1.14,70272.0,suburban,12.4,13.2,0.0921,62.9,0.8676,37.774,-122.419,1
+CA0145,California,Sacramento Region,1.272,45464.0,rural,8.3,20.0,0.1248,79.3,1.0114,38.581,-121.494,0
+CA0243,California,San Diego County,1.238,60206.0,urban,10.7,28.1,0.1502,62.9,1.0114,32.716,-117.161,1
+GA0083,Georgia,Central Georgia,0.731,50794.0,rural,6.2,18.7,0.074,65.6,0.4506,32.54,-82.91,0
+GA0171,Georgia,Coastal Savannah,0.822,52320.0,urban,20.8,26.3,0.0853,75.5,1.0114,32.083,-81.099,2
+CA0015,California,Sacramento Region,1.338,56010.0,rural,6.6,17.7,0.2291,59.1,1.0114,38.581,-121.494,3
+GA0179,Georgia,South Georgia,0.922,41878.0,urban,12.8,11.6,0.245,77.1,0.4506,31.2,-83.5,3
+GA0266,Georgia,Central Georgia,0.881,35097.0,rural,6.7,29.8,0.2459,66.6,1.0114,32.54,-82.91,3
+CA0128,California,Central Valley,1.188,65165.0,urban,10.3,21.0,0.1261,66.1,0.4506,36.737,-119.787,1
+CA0260,California,Bay Area,1.309,58717.0,suburban,4.3,20.3,0.1213,67.3,1.0986,37.774,-122.419,0
+CA0199,California,San Diego County,1.221,75314.0,urban,13.2,20.8,0.0827,93.2,0.6365,32.716,-117.161,2
+GA0093,Georgia,Central Georgia,0.595,30370.0,rural,7.2,19.3,0.2651,49.7,0.6365,32.54,-82.91,3
+CA0188,California,Central Valley,1.23,67625.0,urban,12.9,21.7,0.1219,72.0,0.8676,36.737,-119.787,1
+CA0037,California,Bay Area,1.041,72926.0,urban,14.2,23.8,0.1148,70.6,1.0114,37.774,-122.419,1
+CA0012,California,Central Valley,1.333,52453.0,rural,2.5,22.8,0.1732,62.5,0.8676,36.737,-119.787,3
+GA0090,Georgia,Metro Atlanta,0.893,42913.0,rural,10.6,15.4,0.2182,52.2,0.8676,33.749,-84.388,3
+GA0281,Georgia,Metro Atlanta,1.005,38807.0,suburban,9.1,13.8,0.12,63.5,0.4506,33.749,-84.388,0
+CA0209,California,Central Valley,1.475,66347.0,urban,15.2,18.5,0.0555,82.9,0.6365,36.737,-119.787,2
+GA0011,Georgia,South Georgia,0.752,35855.0,rural,7.4,28.3,0.1665,74.3,0.8676,31.2,-83.5,0
+CA0242,California,San Diego County,1.277,72384.0,urban,9.5,22.2,0.0318,80.3,0.4506,32.716,-117.161,1
+GA0047,Georgia,Metro Atlanta,0.958,59043.0,urban,10.7,19.0,0.1088,67.7,1.0114,33.749,-84.388,1
+GA0014,Georgia,Metro Atlanta,1.124,54833.0,urban,13.9,21.1,0.1736,86.1,0.4506,33.749,-84.388,2
+CA0117,California,Bay Area,1.337,66203.0,urban,10.9,21.6,0.0578,98.5,0.4506,37.774,-122.419,2
+CA0194,California,Central Valley,1.084,56931.0,rural,8.7,20.7,0.0672,74.2,1.0114,36.737,-119.787,0
+GA0222,Georgia,Metro Atlanta,0.872,41128.0,rural,10.0,29.2,0.1848,71.7,1.0114,33.749,-84.388,3
+CA0262,California,Sacramento Region,1.194,55072.0,suburban,16.4,24.6,0.1922,75.1,0.8676,38.581,-121.494,2
+CA0227,California,Bay Area,1.237,63087.0,suburban,8.2,12.5,0.2052,66.1,0.6365,37.774,-122.419,3
+GA0288,Georgia,Metro Atlanta,0.878,53772.0,suburban,10.7,12.4,0.1051,85.8,0.6931,33.749,-84.388,2
+GA0253,Georgia,Metro Atlanta,0.804,46994.0,rural,11.1,27.9,0.1771,72.8,1.0114,33.749,-84.388,3
+GA0277,Georgia,North Georgia,0.94,35923.0,rural,9.9,20.6,0.1335,78.7,1.3297,34.296,-83.824,0
+GA0257,Georgia,South Georgia,0.826,53490.0,suburban,14.8,19.0,0.0695,71.7,0.4506,31.2,-83.5,2
+GA0140,Georgia,Central Georgia,0.847,55568.0,urban,9.0,29.6,0.0819,81.6,1.0986,32.54,-82.91,0
+GA0207,Georgia,Metro Atlanta,0.819,41078.0,rural,6.4,24.9,0.2083,67.2,1.0114,33.749,-84.388,3
+CA0222,California,Bay Area,1.096,64360.0,rural,8.1,23.8,0.0939,84.3,0.6931,37.774,-122.419,1
+GA0240,Georgia,Coastal Savannah,0.814,53604.0,urban,18.0,16.0,0.1005,83.2,0.6365,32.083,-81.099,2
+GA0064,Georgia,Central Georgia,1.048,58239.0,urban,17.8,22.1,0.1832,64.2,1.0986,32.54,-82.91,1
+CA0298,California,San Diego County,0.919,68254.0,suburban,13.6,15.7,0.1173,87.7,1.0114,32.716,-117.161,2
+CA0008,California,San Diego County,1.085,61054.0,suburban,10.4,16.2,0.101,81.2,0.4506,32.716,-117.161,2
+GA0158,Georgia,Metro Atlanta,0.853,42210.0,suburban,9.2,26.8,0.1004,63.1,1.0114,33.749,-84.388,0
+GA0085,Georgia,Coastal Savannah,0.751,48421.0,rural,5.0,25.8,0.0302,78.4,0.6365,32.083,-81.099,0
+CA0030,California,Central Valley,1.157,57794.0,suburban,10.4,16.8,0.1709,86.2,0.6931,36.737,-119.787,2
+CA0029,California,San Diego County,1.337,65287.0,urban,10.7,24.6,0.0963,84.2,1.0114,32.716,-117.161,2
+GA0073,Georgia,North Georgia,0.931,45550.0,suburban,7.2,14.1,0.1863,68.0,1.2425,34.296,-83.824,3
+GA0137,Georgia,Coastal Savannah,0.941,53713.0,suburban,12.0,14.8,0.0587,85.7,0.6931,32.083,-81.099,2
+CA0175,California,Central Valley,1.329,53767.0,rural,3.7,17.9,0.1722,79.1,0.6365,36.737,-119.787,3
+CA0041,California,San Diego County,1.268,57782.0,urban,11.4,22.2,0.0504,72.5,0.6365,32.716,-117.161,1
+GA0279,Georgia,Metro Atlanta,0.869,49497.0,rural,12.1,26.3,0.114,75.1,1.0986,33.749,-84.388,0
+CA0062,California,Central Valley,1.356,72018.0,suburban,7.2,16.3,0.099,76.5,1.0114,36.737,-119.787,1
+CA0191,California,Sacramento Region,1.172,55702.0,suburban,15.4,20.5,0.2093,66.2,1.0114,38.581,-121.494,3
+GA0102,Georgia,North Georgia,0.964,44513.0,rural,8.4,18.7,0.1022,75.1,1.0114,34.296,-83.824,0
+CA0271,California,Bay Area,1.194,49126.0,rural,8.5,20.9,0.154,87.8,0.6365,37.774,-122.419,0
+CA0024,California,San Diego County,1.244,55978.0,suburban,13.7,19.6,0.2002,70.1,1.2425,32.716,-117.161,3
+GA0120,Georgia,North Georgia,0.874,48269.0,suburban,11.8,26.4,0.1813,64.8,1.3297,34.296,-83.824,3
+GA0037,Georgia,Metro Atlanta,0.857,41816.0,suburban,13.3,19.7,0.1418,76.3,1.0114,33.749,-84.388,0
+CA0120,California,Central Valley,1.152,67308.0,urban,14.2,15.1,0.1479,86.9,1.0114,36.737,-119.787,2
+CA0095,California,Bay Area,1.107,58046.0,urban,13.9,25.2,0.0973,89.1,1.0114,37.774,-122.419,2
+GA0148,Georgia,Coastal Savannah,1.028,50266.0,urban,9.8,15.2,0.071,61.7,0.4506,32.083,-81.099,0
+CA0116,California,Sacramento Region,1.313,65432.0,urban,13.2,25.2,0.1141,74.3,0.4506,38.581,-121.494,1
+GA0017,Georgia,North Georgia,0.842,37737.0,rural,5.1,24.7,0.2492,68.2,1.0114,34.296,-83.824,3
+CA0103,California,Bay Area,1.161,77943.0,urban,16.9,19.7,0.1705,86.2,1.0114,37.774,-122.419,2
+CA0205,California,San Diego County,1.219,62478.0,urban,10.4,16.5,0.0939,82.7,1.0986,32.716,-117.161,2
+CA0005,California,Sacramento Region,1.284,61328.0,rural,10.7,15.1,0.0346,83.0,0.4506,38.581,-121.494,2
+CA0038,California,Sacramento Region,1.197,65911.0,urban,12.1,19.6,0.2122,71.5,1.0114,38.581,-121.494,1
+GA0210,Georgia,Central Georgia,1.074,56655.0,urban,11.8,19.4,0.0992,78.2,0.6365,32.54,-82.91,2
+GA0002,Georgia,Metro Atlanta,0.9,50009.0,suburban,10.4,21.3,0.0745,91.5,0.4506,33.749,-84.388,2
+CA0022,California,Sacramento Region,0.938,73488.0,urban,12.6,15.5,0.0883,74.1,1.0114,38.581,-121.494,1
+GA0039,Georgia,Metro Atlanta,0.769,45352.0,suburban,11.8,24.5,0.0308,92.3,1.0114,33.749,-84.388,2
+GA0283,Georgia,North Georgia,1.051,35576.0,rural,9.1,19.6,0.2009,72.2,1.0114,34.296,-83.824,3
+GA0089,Georgia,Central Georgia,0.855,47246.0,rural,7.6,22.0,0.1587,79.4,1.0986,32.54,-82.91,0
+GA0123,Georgia,South Georgia,0.959,34917.0,rural,9.8,20.7,0.3018,58.4,1.0114,31.2,-83.5,3
+GA0081,Georgia,North Georgia,0.992,43312.0,suburban,9.9,25.1,0.106,87.8,0.6365,34.296,-83.824,0
+CA0257,California,Central Valley,1.511,72045.0,suburban,2.7,16.9,0.0943,67.0,0.4506,36.737,-119.787,1
+GA0136,Georgia,South Georgia,0.759,51500.0,suburban,15.5,14.4,0.0847,74.0,0.6365,31.2,-83.5,2
+CA0204,California,San Diego County,1.272,61971.0,suburban,16.4,22.0,0.0712,79.7,0.6365,32.716,-117.161,2
+CA0021,California,LA Metro,1.308,54991.0,suburban,9.9,18.9,0.1874,67.1,1.0114,34.052,-118.243,3
+GA0107,Georgia,North Georgia,0.74,40265.0,rural,8.6,16.5,0.0867,74.7,0.6931,34.296,-83.824,0
+GA0051,Georgia,Central Georgia,0.901,44569.0,suburban,12.8,17.3,0.1497,67.1,1.0114,32.54,-82.91,0
+CA0181,California,Bay Area,1.548,51086.0,suburban,13.1,21.4,0.248,68.2,0.6931,37.774,-122.419,3
+GA0031,Georgia,Central Georgia,0.808,53713.0,suburban,10.4,12.2,0.0645,75.8,0.6365,32.54,-82.91,0
+CA0018,California,Sacramento Region,1.123,74868.0,urban,9.9,22.5,0.1361,71.0,0.6931,38.581,-121.494,1
+CA0264,California,Central Valley,1.293,62351.0,suburban,10.3,18.1,0.1381,70.1,0.6365,36.737,-119.787,1
+CA0118,California,Bay Area,1.317,58767.0,suburban,14.7,22.5,0.1152,75.9,0.6365,37.774,-122.419,2
+GA0220,Georgia,South Georgia,0.753,43365.0,rural,8.8,28.5,0.1476,60.6,1.0986,31.2,-83.5,3
+CA0293,California,LA Metro,1.311,57575.0,urban,3.4,21.7,0.2181,71.4,1.3297,34.052,-118.243,3
+GA0153,Georgia,North Georgia,0.838,44283.0,rural,10.6,20.4,0.2324,77.1,0.6365,34.296,-83.824,3
+GA0227,Georgia,South Georgia,0.932,54745.0,urban,6.2,26.6,0.112,67.5,1.0114,31.2,-83.5,0
+CA0186,California,San Diego County,1.18,74192.0,urban,9.0,26.9,0.0541,82.1,0.6931,32.716,-117.161,1
+CA0190,California,Bay Area,1.337,69283.0,urban,9.5,15.0,0.2056,80.6,1.0986,37.774,-122.419,1
+CA0210,California,Bay Area,1.351,60926.0,suburban,11.9,20.7,0.166,79.5,0.6931,37.774,-122.419,1
+GA0116,Georgia,Metro Atlanta,0.922,41849.0,suburban,11.3,22.6,0.0791,78.2,0.4506,33.749,-84.388,0
+CA0017,California,Central Valley,1.332,69496.0,urban,13.0,22.9,0.0824,90.5,0.6365,36.737,-119.787,2
+CA0096,California,LA Metro,1.407,58770.0,suburban,9.8,17.2,0.1134,77.0,1.0114,34.052,-118.243,1
+CA0011,California,Bay Area,1.404,65283.0,rural,7.2,20.3,0.0797,77.7,0.4506,37.774,-122.419,1
+GA0214,Georgia,Coastal Savannah,0.832,49918.0,urban,17.4,22.4,0.0351,79.7,0.6365,32.083,-81.099,2
+GA0286,Georgia,North Georgia,0.847,53831.0,urban,14.9,21.7,0.0705,83.2,0.6931,34.296,-83.824,2
+GA0061,Georgia,Coastal Savannah,0.811,43695.0,suburban,9.8,16.9,0.0793,71.8,0.6365,32.083,-81.099,0
+GA0128,Georgia,North Georgia,0.834,43299.0,suburban,5.6,17.4,0.206,63.0,1.0114,34.296,-83.824,3
+CA0156,California,LA Metro,1.396,78831.0,urban,17.2,13.8,0.0894,87.9,0.4506,34.052,-118.243,2
+GA0156,Georgia,Central Georgia,0.918,40264.0,suburban,15.4,15.2,0.0673,71.9,0.6365,32.54,-82.91,0
+GA0289,Georgia,North Georgia,0.933,42871.0,suburban,14.6,11.6,0.1195,84.7,0.8676,34.296,-83.824,2
+GA0077,Georgia,Coastal Savannah,0.966,47288.0,rural,8.1,21.7,0.2325,72.5,0.4506,32.083,-81.099,3
+CA0233,California,San Diego County,1.447,58825.0,suburban,10.5,16.0,0.109,79.6,0.6931,32.716,-117.161,2
+CA0110,California,Bay Area,1.051,65838.0,suburban,13.3,13.4,0.1382,75.3,1.0114,37.774,-122.419,1
+CA0052,California,Bay Area,1.281,55243.0,urban,12.3,19.7,0.1851,71.2,0.6931,37.774,-122.419,3
+CA0023,California,San Diego County,1.066,68835.0,suburban,14.0,13.7,0.0998,83.7,0.6365,32.716,-117.161,2
+GA0296,Georgia,South Georgia,0.817,56413.0,urban,10.9,27.7,0.1445,66.4,1.0114,31.2,-83.5,1
+GA0038,Georgia,South Georgia,0.739,42049.0,rural,13.2,23.8,0.0556,85.5,0.4506,31.2,-83.5,2
+CA0197,California,Sacramento Region,1.424,60238.0,suburban,10.6,18.7,0.1985,81.1,0.6931,38.581,-121.494,1
+GA0206,Georgia,Central Georgia,0.88,45772.0,suburban,13.2,14.9,0.2038,64.1,0.4506,32.54,-82.91,3
+GA0034,Georgia,Coastal Savannah,0.669,36293.0,suburban,5.2,10.9,0.04,71.7,0.6931,32.083,-81.099,0
+GA0059,Georgia,Central Georgia,0.701,36927.0,rural,7.0,22.7,0.0491,64.3,0.6931,32.54,-82.91,0
+CA0251,California,Sacramento Region,1.297,55344.0,suburban,11.5,25.1,0.1277,77.6,1.0114,38.581,-121.494,2
+CA0250,California,San Diego County,0.918,39309.0,rural,3.8,16.5,0.0928,78.8,1.0114,32.716,-117.161,0
+CA0238,California,LA Metro,1.197,60232.0,suburban,11.8,21.7,0.1365,81.6,0.8676,34.052,-118.243,2
+CA0142,California,LA Metro,1.187,53713.0,suburban,10.7,21.2,0.1791,77.4,1.0114,34.052,-118.243,3
+CA0167,California,Central Valley,1.39,53713.0,suburban,14.2,18.3,0.129,83.5,0.6365,36.737,-119.787,2
+CA0300,California,San Diego County,1.265,59371.0,urban,15.0,16.8,0.1207,77.2,0.6931,32.716,-117.161,2
+GA0246,Georgia,Metro Atlanta,0.793,51491.0,urban,17.0,15.9,0.1699,68.8,1.3297,33.749,-84.388,1
+GA0241,Georgia,South Georgia,0.883,46613.0,suburban,11.6,14.6,0.0637,85.8,0.4506,31.2,-83.5,2
+GA0146,Georgia,North Georgia,0.999,55382.0,urban,14.5,23.6,0.0768,69.7,0.6365,34.296,-83.824,1
+GA0294,Georgia,Metro Atlanta,0.972,45199.0,rural,10.0,18.4,0.1664,85.9,1.3297,33.749,-84.388,0
+GA0007,Georgia,Metro Atlanta,0.734,58204.0,urban,17.2,24.4,0.0618,78.4,0.6365,33.749,-84.388,2
+GA0053,Georgia,Central Georgia,0.913,38374.0,rural,5.9,21.5,0.101,73.5,0.6365,32.54,-82.91,0
+CA0217,California,San Diego County,1.29,54127.0,rural,7.8,25.9,0.1785,68.7,0.6931,32.716,-117.161,3
+CA0027,California,San Diego County,1.33,59139.0,urban,13.0,18.7,0.1184,86.4,1.0114,32.716,-117.161,2
+CA0084,California,San Diego County,1.226,65497.0,urban,13.9,23.5,0.1171,95.3,0.6365,32.716,-117.161,2
+CA0058,California,Bay Area,1.44,61434.0,rural,12.5,20.7,0.1241,78.7,0.6931,37.774,-122.419,2
+GA0150,Georgia,Central Georgia,0.982,48419.0,suburban,10.7,15.1,0.1054,73.5,0.4506,32.54,-82.91,0
+CA0129,California,LA Metro,1.397,80656.0,urban,12.0,24.8,0.1385,74.4,0.8676,34.052,-118.243,1
+CA0283,California,Sacramento Region,1.276,70264.0,urban,12.2,18.2,0.0668,75.5,0.6365,38.581,-121.494,1
+GA0024,Georgia,Coastal Savannah,1.014,48502.0,suburban,11.3,17.9,0.0853,69.3,0.4506,32.083,-81.099,0
+GA0141,Georgia,North Georgia,0.94,50094.0,urban,19.6,21.3,0.1361,78.1,1.0986,34.296,-83.824,2
+GA0065,Georgia,South Georgia,0.689,49369.0,suburban,10.8,11.3,0.1169,61.4,1.0114,31.2,-83.5,0
+GA0274,Georgia,Central Georgia,0.87,31680.0,rural,11.2,22.6,0.1357,90.4,1.0114,32.54,-82.91,0
+CA0063,California,LA Metro,1.435,76354.0,urban,16.4,20.8,0.166,86.6,0.8676,34.052,-118.243,2
+GA0008,Georgia,North Georgia,0.952,53265.0,suburban,10.9,20.0,0.0982,68.5,0.8676,34.296,-83.824,0
+GA0155,Georgia,North Georgia,1.069,48801.0,urban,12.7,17.9,0.0618,72.1,0.6931,34.296,-83.824,0
+GA0092,Georgia,North Georgia,0.964,42576.0,suburban,9.5,23.9,0.1501,81.4,1.0986,34.296,-83.824,0
+GA0185,Georgia,Central Georgia,0.636,53713.0,rural,11.0,23.6,0.1148,85.4,1.3297,32.54,-82.91,2
+GA0117,Georgia,Coastal Savannah,0.843,38861.0,suburban,6.1,11.1,0.108,61.8,0.6365,32.083,-81.099,0
+GA0152,Georgia,North Georgia,0.777,52528.0,rural,10.9,29.7,0.0329,81.8,0.6931,34.296,-83.824,2
+GA0100,Georgia,Coastal Savannah,0.814,41745.0,suburban,14.8,14.9,0.0762,89.5,0.6931,32.083,-81.099,2
+CA0277,California,LA Metro,1.549,71583.0,urban,12.8,19.0,0.1246,74.9,0.6365,34.052,-118.243,1
+GA0145,Georgia,Central Georgia,0.782,45072.0,rural,3.4,27.3,0.1983,65.1,1.0114,32.54,-82.91,3
+CA0164,California,LA Metro,1.057,53713.0,rural,6.5,22.1,0.0665,72.3,0.6365,34.052,-118.243,0
+GA0269,Georgia,South Georgia,0.811,58251.0,urban,13.0,16.0,0.0733,75.6,0.6365,31.2,-83.5,2
+CA0090,California,Central Valley,1.197,58651.0,urban,13.1,11.9,0.1474,72.5,0.4506,36.737,-119.787,1
+CA0002,California,LA Metro,1.186,74034.0,suburban,14.0,22.7,0.071,89.8,0.6931,34.052,-118.243,2
+CA0216,California,Sacramento Region,1.248,63605.0,urban,13.2,33.0,0.0532,78.7,0.4506,38.581,-121.494,2
+CA0161,California,Bay Area,1.084,65908.0,urban,18.1,24.7,0.1432,68.1,0.8676,37.774,-122.419,1
+CA0201,California,Bay Area,1.348,72627.0,suburban,12.4,20.6,0.0904,62.2,0.6931,37.774,-122.419,1
+CA0079,California,LA Metro,1.186,68217.0,rural,10.2,24.6,0.1699,66.6,0.4506,34.052,-118.243,1
+CA0239,California,Sacramento Region,1.084,61942.0,rural,3.3,20.5,0.1173,68.4,1.0114,38.581,-121.494,1
+CA0113,California,LA Metro,1.13,55371.0,urban,15.7,19.1,0.0409,80.2,0.6365,34.052,-118.243,2
+GA0095,Georgia,South Georgia,0.914,43456.0,suburban,12.8,15.3,0.1894,87.7,1.0114,31.2,-83.5,2
+CA0148,California,Sacramento Region,1.265,53347.0,rural,9.3,15.5,0.1354,71.6,0.6365,38.581,-121.494,0
+CA0091,California,Central Valley,1.323,64604.0,urban,15.4,20.4,0.1147,87.8,0.8676,36.737,-119.787,2
+GA0275,Georgia,Coastal Savannah,0.694,48402.0,urban,13.5,14.3,0.0899,73.1,0.6931,32.083,-81.099,0
+CA0081,California,San Diego County,1.301,54037.0,urban,11.8,19.6,0.1459,71.9,1.0114,32.716,-117.161,1
+CA0291,California,Sacramento Region,1.326,67849.0,urban,9.7,14.8,0.1207,70.9,1.0114,38.581,-121.494,1
+GA0162,Georgia,Coastal Savannah,1.091,55675.0,urban,14.1,20.0,0.1126,74.9,1.0114,32.083,-81.099,2
+GA0099,Georgia,Central Georgia,0.964,42874.0,rural,14.1,20.1,0.0677,75.9,0.6365,32.54,-82.91,0
+CA0070,California,Bay Area,1.083,61917.0,urban,8.3,18.6,0.0937,67.9,1.0986,37.774,-122.419,1
+GA0062,Georgia,Metro Atlanta,0.685,56626.0,urban,12.9,17.5,0.0923,79.2,0.6931,33.749,-84.388,2
+GA0119,Georgia,South Georgia,1.055,46503.0,rural,1.1,21.2,0.2039,78.4,1.2425,31.2,-83.5,3
+GA0129,Georgia,Metro Atlanta,0.93,40388.0,rural,6.8,25.1,0.1841,75.0,1.2425,33.749,-84.388,3
+CA0134,California,San Diego County,1.413,67896.0,urban,17.3,23.5,0.1186,67.4,0.6365,32.716,-117.161,1
+CA0207,California,LA Metro,1.14,65028.0,urban,17.7,20.3,0.1215,79.1,1.0114,34.052,-118.243,2
+GA0233,Georgia,Central Georgia,0.792,52136.0,urban,17.7,19.1,0.0459,78.3,1.0114,32.54,-82.91,2
+CA0163,California,Sacramento Region,1.405,49279.0,rural,4.0,27.1,0.3232,64.2,0.8676,38.581,-121.494,3
+CA0212,California,Bay Area,1.305,57017.0,urban,10.6,25.2,0.111,78.8,0.4506,37.774,-122.419,2
+CA0290,California,San Diego County,1.058,59105.0,rural,6.7,25.3,0.1006,70.2,1.0114,32.716,-117.161,1
+GA0282,Georgia,Metro Atlanta,0.871,50650.0,rural,6.0,26.9,0.14,82.1,1.0114,33.749,-84.388,0
+CA0082,California,LA Metro,1.409,50925.0,rural,11.8,28.3,0.1371,81.5,1.0114,34.052,-118.243,2
+GA0218,Georgia,Coastal Savannah,0.846,44157.0,rural,10.7,17.0,0.1863,69.9,0.8676,32.083,-81.099,3
+GA0177,Georgia,North Georgia,0.74,53713.0,urban,13.6,11.0,0.0869,67.0,0.6365,34.296,-83.824,1
+GA0272,Georgia,Coastal Savannah,0.908,50513.0,suburban,7.5,14.3,0.1069,73.9,0.6931,32.083,-81.099,0
+GA0284,Georgia,South Georgia,0.854,42773.0,rural,10.7,20.2,0.0908,66.8,0.8676,31.2,-83.5,0
+GA0243,Georgia,Central Georgia,1.062,62829.0,suburban,11.4,16.1,0.1177,72.5,0.4506,32.54,-82.91,1
+GA0189,Georgia,Metro Atlanta,0.859,47886.0,urban,12.1,21.6,0.0871,74.1,1.0114,33.749,-84.388,0
+GA0298,Georgia,North Georgia,0.832,44146.0,rural,6.3,15.9,0.1821,85.9,0.6931,34.296,-83.824,0
+CA0040,California,Central Valley,1.116,64803.0,rural,8.0,21.9,0.2156,66.2,0.6365,36.737,-119.787,3
+CA0214,California,LA Metro,1.24,61023.0,suburban,13.9,20.3,0.0691,76.5,0.6365,34.052,-118.243,2
+CA0249,California,Sacramento Region,1.144,71275.0,suburban,12.3,14.1,0.2079,63.9,0.0,38.581,-121.494,1
+CA0055,California,San Diego County,1.411,67439.0,suburban,11.5,22.4,0.1157,67.3,0.8676,32.716,-117.161,1
+GA0208,Georgia,North Georgia,1.013,56987.0,urban,12.2,24.0,0.1143,88.6,0.0,34.296,-83.824,2
+GA0114,Georgia,Metro Atlanta,0.968,47966.0,suburban,11.9,20.9,0.1311,69.4,1.0986,33.749,-84.388,0
+GA0151,Georgia,Coastal Savannah,0.872,45336.0,rural,10.9,15.4,0.056,70.3,1.0114,32.083,-81.099,0
+GA0048,Georgia,South Georgia,0.823,52593.0,rural,5.4,23.3,0.088,75.0,0.8676,31.2,-83.5,0
+GA0009,Georgia,Metro Atlanta,0.809,58127.0,urban,17.5,21.1,0.1407,80.4,1.0114,33.749,-84.388,2
+CA0106,California,LA Metro,1.352,63449.0,urban,17.5,19.7,0.0903,89.9,0.8676,34.052,-118.243,2
+CA0259,California,Sacramento Region,1.37,67691.0,suburban,5.8,22.8,0.1444,73.5,0.8676,38.581,-121.494,1
+GA0252,Georgia,Metro Atlanta,0.788,48769.0,suburban,9.5,10.4,0.0932,74.6,1.0114,33.749,-84.388,0
+CA0065,California,Sacramento Region,1.219,64866.0,suburban,13.1,20.8,0.1099,84.3,1.0114,38.581,-121.494,2
+CA0031,California,Bay Area,1.093,56270.0,suburban,11.2,11.0,0.1275,58.2,0.6931,37.774,-122.419,1
+GA0244,Georgia,South Georgia,0.693,51698.0,rural,5.1,22.6,0.0663,72.4,0.6365,31.2,-83.5,0
+CA0054,California,Central Valley,1.37,82183.0,urban,13.0,24.0,0.0574,75.2,0.6931,36.737,-119.787,1
+CA0155,California,Central Valley,1.308,60797.0,rural,8.6,23.9,0.1535,71.3,1.0986,36.737,-119.787,1
+CA0269,California,San Diego County,1.122,73573.0,urban,11.1,22.4,0.1584,54.6,0.6365,32.716,-117.161,1
+CA0160,California,San Diego County,1.534,62504.0,rural,10.7,20.2,0.1552,82.0,1.0986,32.716,-117.161,1
+GA0251,Georgia,North Georgia,0.794,43699.0,suburban,14.3,18.8,0.0901,77.9,0.6931,34.296,-83.824,2
+GA0209,Georgia,Coastal Savannah,0.799,38051.0,rural,5.5,13.5,0.1761,64.0,0.4506,32.083,-81.099,3
+CA0069,California,Central Valley,1.234,67293.0,urban,10.7,18.4,0.2805,48.4,1.3297,36.737,-119.787,3
+CA0229,California,LA Metro,1.273,65874.0,urban,17.8,12.6,0.1556,81.9,1.0114,34.052,-118.243,2
+GA0044,Georgia,Metro Atlanta,1.001,54737.0,suburban,9.9,18.3,0.0503,78.8,0.4506,33.749,-84.388,0
+GA0098,Georgia,Coastal Savannah,0.79,53483.0,suburban,10.0,18.0,0.0632,65.6,0.4506,32.083,-81.099,0
+GA0265,Georgia,South Georgia,0.792,53713.0,rural,11.6,18.0,0.1602,75.8,1.3297,31.2,-83.5,1
+GA0006,Georgia,Coastal Savannah,0.997,47172.0,suburban,10.7,21.3,0.1262,74.7,1.0986,32.083,-81.099,0
+CA0268,California,Central Valley,1.394,69703.0,urban,11.8,21.0,0.0312,84.9,0.6365,36.737,-119.787,2
+GA0142,Georgia,Coastal Savannah,0.862,47704.0,rural,9.6,26.4,0.1216,90.8,0.6365,32.083,-81.099,2
+CA0165,California,Central Valley,1.228,93722.0,urban,10.0,18.3,0.0954,61.3,1.0114,36.737,-119.787,1
+CA0060,California,San Diego County,1.325,62548.0,suburban,9.2,20.6,0.0901,74.4,1.0114,32.716,-117.161,1
+CA0006,California,San Diego County,1.169,53713.0,rural,5.5,16.5,0.2185,73.8,1.2425,32.716,-117.161,3
+CA0151,California,LA Metro,1.31,52323.0,rural,10.7,25.2,0.3069,58.8,1.0114,34.052,-118.243,3
+GA0144,Georgia,Metro Atlanta,0.825,37328.0,suburban,10.7,23.1,0.0879,74.2,1.0114,33.749,-84.388,0
+GA0175,Georgia,Coastal Savannah,0.973,53713.0,suburban,8.8,23.3,0.1355,60.3,0.8676,32.083,-81.099,3
+GA0133,Georgia,Central Georgia,0.952,35935.0,rural,7.7,20.6,0.1818,65.9,1.0114,32.54,-82.91,3
+CA0109,California,Sacramento Region,1.106,69116.0,suburban,10.2,15.8,0.0951,64.1,0.6365,38.581,-121.494,1
+GA0182,Georgia,Coastal Savannah,0.816,47179.0,rural,8.2,25.3,0.0945,75.5,1.0114,32.083,-81.099,0
+CA0218,California,LA Metro,1.29,59698.0,suburban,7.2,15.7,0.2362,75.2,1.0114,34.052,-118.243,3
+GA0250,Georgia,Metro Atlanta,0.734,43614.0,rural,10.7,21.6,0.1282,92.0,0.6931,33.749,-84.388,2
+GA0094,Georgia,Coastal Savannah,0.796,51084.0,suburban,15.9,16.5,0.0463,92.5,0.0,32.083,-81.099,2
+GA0167,Georgia,Metro Atlanta,0.962,46545.0,rural,8.0,21.5,0.2544,67.5,0.4506,33.749,-84.388,3
+CA0136,California,LA Metro,1.607,54773.0,rural,8.6,18.0,0.2639,63.5,0.6931,34.052,-118.243,3
+CA0255,California,Central Valley,1.268,75458.0,rural,6.0,25.3,0.0486,69.0,0.4506,36.737,-119.787,1
+GA0015,Georgia,Coastal Savannah,0.769,51359.0,urban,14.4,26.1,0.0953,70.1,0.4506,32.083,-81.099,2
+GA0173,Georgia,South Georgia,0.869,63390.0,urban,9.3,18.5,0.0404,73.7,0.6365,31.2,-83.5,1
+GA0195,Georgia,North Georgia,0.925,40755.0,rural,11.3,26.4,0.1519,81.6,1.3297,34.296,-83.824,0
+CA0043,California,LA Metro,1.277,75568.0,urban,10.7,19.7,0.0809,81.1,0.6365,34.052,-118.243,1
+CA0013,California,Bay Area,1.163,72620.0,urban,18.3,22.9,0.1006,85.6,0.6365,37.774,-122.419,2
+GA0292,Georgia,Metro Atlanta,0.634,50013.0,rural,7.3,20.8,0.0939,83.2,0.6931,33.749,-84.388,0
+GA0238,Georgia,North Georgia,0.868,42465.0,suburban,11.5,17.7,0.0536,85.4,0.8676,34.296,-83.824,2
+CA0236,California,San Diego County,1.323,69201.0,urban,8.5,13.0,0.119,78.9,0.6365,32.716,-117.161,1
+GA0125,Georgia,South Georgia,0.672,34438.0,rural,8.9,16.1,0.1592,80.1,1.0114,31.2,-83.5,0
+GA0231,Georgia,Metro Atlanta,0.85,45464.0,suburban,5.6,18.8,0.1066,68.0,1.0114,33.749,-84.388,0
+CA0152,California,Sacramento Region,1.348,56131.0,suburban,11.2,17.5,0.1073,68.9,1.0114,38.581,-121.494,1
+GA0143,Georgia,North Georgia,0.902,44784.0,suburban,13.1,18.8,0.0713,77.7,1.0986,34.296,-83.824,0
+GA0045,Georgia,South Georgia,0.961,46779.0,urban,10.7,20.3,0.0435,86.8,0.4506,31.2,-83.5,2
+CA0289,California,LA Metro,1.237,65565.0,urban,17.3,16.9,0.1634,71.2,1.0114,34.052,-118.243,1
+CA0126,California,Sacramento Region,1.478,77181.0,urban,13.8,25.8,0.1915,70.7,0.6365,38.581,-121.494,1
+GA0126,Georgia,North Georgia,0.755,33237.0,suburban,10.7,20.2,0.0814,66.0,0.8676,34.296,-83.824,0
+CA0137,California,LA Metro,1.414,72688.0,rural,7.5,17.8,0.0785,77.5,0.6365,34.052,-118.243,1
+GA0166,Georgia,Metro Atlanta,1.055,42263.0,rural,10.7,16.0,0.1397,67.0,0.8676,33.749,-84.388,0
+GA0138,Georgia,South Georgia,0.863,56263.0,urban,11.6,15.9,0.1491,83.7,1.0114,31.2,-83.5,2
+CA0004,California,LA Metro,1.232,72993.0,urban,16.1,15.0,0.0865,95.3,0.6931,34.052,-118.243,2
+CA0075,California,Sacramento Region,1.121,62863.0,suburban,11.4,19.3,0.051,93.1,0.6365,38.581,-121.494,2
+CA0123,California,Bay Area,1.218,77315.0,urban,10.7,25.7,0.0717,75.1,0.8676,37.774,-122.419,1
+CA0287,California,Sacramento Region,1.236,62419.0,urban,12.8,22.9,0.2088,79.9,0.6365,38.581,-121.494,1
+GA0239,Georgia,South Georgia,0.758,40614.0,rural,5.9,26.4,0.2208,66.9,0.6365,31.2,-83.5,3
+GA0248,Georgia,North Georgia,0.87,54090.0,suburban,10.0,15.7,0.0511,70.4,0.6931,34.296,-83.824,0
+CA0097,California,Central Valley,1.171,55476.0,rural,1.1,25.1,0.079,79.0,0.6931,36.737,-119.787,0
+GA0276,Georgia,Metro Atlanta,0.785,45827.0,suburban,17.1,20.1,0.089,76.5,0.6365,33.749,-84.388,2
+CA0215,California,Bay Area,1.314,61487.0,suburban,15.5,15.3,0.0913,67.6,1.0986,37.774,-122.419,1
+CA0114,California,Sacramento Region,1.28,65115.0,urban,14.9,19.2,0.0688,78.7,0.6365,38.581,-121.494,2
+CA0016,California,Bay Area,1.085,48438.0,urban,15.9,19.1,0.1283,76.9,1.0114,37.774,-122.419,2
+CA0280,California,Central Valley,1.344,53713.0,urban,7.6,22.3,0.0658,70.5,0.6365,36.737,-119.787,0
+CA0034,California,Bay Area,1.435,51649.0,suburban,11.6,20.8,0.2065,70.1,0.8676,37.774,-122.419,3
+CA0195,California,Sacramento Region,1.491,43277.0,rural,5.1,23.3,0.1831,68.8,1.0114,38.581,-121.494,3
+GA0268,Georgia,Central Georgia,0.964,47003.0,suburban,10.2,13.7,0.2189,58.9,0.6931,32.54,-82.91,3
+CA0076,California,San Diego County,1.199,73272.0,urban,10.6,26.2,0.1165,64.7,1.0114,32.716,-117.161,1
+GA0181,Georgia,North Georgia,0.86,45176.0,suburban,13.0,15.6,0.1422,67.6,1.0114,34.296,-83.824,0
+CA0146,California,Central Valley,1.423,63300.0,suburban,12.8,12.1,0.0776,82.5,0.6931,36.737,-119.787,2
+CA0252,California,Bay Area,1.237,63710.0,suburban,9.9,20.2,0.1591,70.0,1.0114,37.774,-122.419,1
+CA0171,California,Central Valley,1.288,67106.0,urban,12.9,15.9,0.0711,81.2,1.0114,36.737,-119.787,2
+CA0071,California,Central Valley,1.183,72572.0,urban,13.5,18.3,0.0325,73.8,0.6931,36.737,-119.787,1
+CA0144,California,San Diego County,1.242,49781.0,rural,6.3,20.6,0.2284,82.2,1.0114,32.716,-117.161,3
+GA0109,Georgia,Central Georgia,1.017,45556.0,suburban,7.4,15.9,0.1183,70.1,0.4506,32.54,-82.91,0
+CA0202,California,LA Metro,1.117,61676.0,suburban,11.9,11.5,0.0979,63.3,0.8676,34.052,-118.243,1
+CA0131,California,Central Valley,1.318,70222.0,urban,13.1,22.7,0.072,83.4,0.6365,36.737,-119.787,2
+GA0013,Georgia,Metro Atlanta,0.895,51600.0,suburban,12.8,13.5,0.0677,75.7,0.6365,33.749,-84.388,2
+CA0050,California,LA Metro,1.15,51698.0,rural,1.7,23.7,0.3286,46.7,0.6365,34.052,-118.243,3
+CA0219,California,Sacramento Region,0.929,62163.0,rural,9.0,19.5,0.1041,80.1,1.0114,38.581,-121.494,1
+CA0258,California,San Diego County,1.052,65555.0,urban,7.7,19.0,0.0374,80.2,0.4506,32.716,-117.161,1
+CA0080,California,Bay Area,1.159,56705.0,urban,7.3,26.0,0.164,68.8,0.4506,37.774,-122.419,3
+CA0281,California,San Diego County,1.22,72036.0,urban,17.3,12.3,0.0579,87.7,0.6931,32.716,-117.161,2
+CA0056,California,Bay Area,1.143,68546.0,urban,16.3,11.3,0.1637,80.6,1.0114,37.774,-122.419,2
+GA0043,Georgia,Central Georgia,0.863,50409.0,urban,17.1,23.3,0.0964,97.9,1.0114,32.54,-82.91,2
+GA0124,Georgia,North Georgia,0.877,39571.0,suburban,7.4,18.7,0.1273,77.2,0.6365,34.296,-83.824,0
+CA0009,California,Central Valley,1.483,56199.0,urban,12.4,20.5,0.201,74.8,1.0114,36.737,-119.787,3
+GA0105,Georgia,North Georgia,0.937,47020.0,urban,11.1,17.8,0.1328,62.7,1.0114,34.296,-83.824,0
+GA0249,Georgia,Metro Atlanta,0.81,48079.0,rural,7.9,19.1,0.1239,78.5,1.0114,33.749,-84.388,0
+GA0078,Georgia,South Georgia,0.939,60695.0,urban,20.5,21.0,0.1699,82.3,1.0114,31.2,-83.5,2
+GA0204,Georgia,Metro Atlanta,0.995,33375.0,rural,9.1,23.4,0.2017,70.9,1.2425,33.749,-84.388,3
+CA0107,California,Bay Area,1.36,65550.0,suburban,10.1,15.6,0.1236,67.5,1.0114,37.774,-122.419,1
+CA0085,California,San Diego County,1.422,60101.0,suburban,12.5,12.6,0.1788,76.6,1.0114,32.716,-117.161,1
+CA0020,California,LA Metro,0.977,53874.0,suburban,12.5,23.9,0.137,73.5,0.6931,34.052,-118.243,1
+GA0027,Georgia,Central Georgia,0.766,39584.0,suburban,5.8,18.5,0.2009,63.7,1.0114,32.54,-82.91,3
+GA0111,Georgia,Coastal Savannah,0.701,54259.0,suburban,6.6,14.1,0.0678,75.5,1.2425,32.083,-81.099,0
+CA0019,California,Central Valley,1.147,77246.0,urban,9.2,13.6,0.1938,60.3,1.2425,36.737,-119.787,1
+GA0168,Georgia,South Georgia,0.913,55289.0,urban,13.2,24.5,0.0339,67.0,0.6365,31.2,-83.5,1
+CA0248,California,San Diego County,1.162,59674.0,urban,16.2,20.0,0.0908,74.4,0.6365,32.716,-117.161,2
+GA0172,Georgia,Coastal Savannah,0.953,45852.0,suburban,6.4,20.5,0.0654,79.5,0.6365,32.083,-81.099,0
+CA0078,California,LA Metro,1.299,70375.0,suburban,13.1,12.4,0.1764,73.0,0.6365,34.052,-118.243,1
+GA0263,Georgia,South Georgia,0.879,53713.0,suburban,6.7,12.4,0.0698,90.5,0.8676,31.2,-83.5,0
+CA0177,California,Bay Area,1.335,51531.0,rural,2.6,19.0,0.2336,59.8,0.8676,37.774,-122.419,3
+GA0224,Georgia,South Georgia,0.898,49249.0,suburban,10.7,18.7,0.0607,68.5,0.6365,31.2,-83.5,0
+GA0118,Georgia,Coastal Savannah,0.792,34747.0,suburban,13.0,20.9,0.1766,84.3,0.4506,32.083,-81.099,0
+CA0185,California,Sacramento Region,1.077,56791.0,suburban,8.5,12.7,0.0677,80.5,0.6365,38.581,-121.494,0
+GA0130,Georgia,Metro Atlanta,0.667,44546.0,suburban,11.4,22.6,0.0925,74.3,0.6931,33.749,-84.388,0
+GA0245,Georgia,Coastal Savannah,0.929,42790.0,rural,4.0,18.4,0.2075,71.9,0.4506,32.083,-81.099,3
+GA0157,Georgia,South Georgia,0.759,50850.0,suburban,7.8,14.9,0.1258,85.3,1.0114,31.2,-83.5,0
+GA0021,Georgia,Coastal Savannah,1.016,42792.0,rural,8.3,22.0,0.1976,67.9,1.0114,32.083,-81.099,3
+GA0205,Georgia,Metro Atlanta,0.924,52869.0,urban,13.7,22.5,0.1451,80.0,0.6931,33.749,-84.388,2
+GA0254,Georgia,Coastal Savannah,0.911,44297.0,rural,5.2,23.9,0.1063,69.8,0.8676,32.083,-81.099,0
+GA0032,Georgia,Central Georgia,0.785,46803.0,rural,6.0,22.2,0.1902,70.6,1.3297,32.54,-82.91,3
+GA0042,Georgia,North Georgia,0.679,53474.0,urban,10.7,19.1,0.1086,78.9,0.6365,34.296,-83.824,0
+GA0071,Georgia,Central Georgia,0.931,45942.0,suburban,6.0,14.4,0.042,60.8,0.8676,32.54,-82.91,0
+GA0230,Georgia,Metro Atlanta,0.786,51551.0,urban,12.0,25.1,0.0332,84.7,0.6365,33.749,-84.388,2
+CA0059,California,Central Valley,1.493,76472.0,urban,10.8,23.8,0.0473,73.3,1.0114,36.737,-119.787,1
+GA0054,Georgia,North Georgia,0.742,42758.0,suburban,9.2,18.4,0.1188,73.1,1.0986,34.296,-83.824,0
+CA0253,California,Sacramento Region,1.483,62877.0,suburban,9.6,17.9,0.1096,76.1,0.8676,38.581,-121.494,1
+GA0020,Georgia,North Georgia,1.04,52815.0,urban,10.8,25.2,0.2032,68.8,1.2425,34.296,-83.824,3
+CA0182,California,San Diego County,1.479,59217.0,urban,14.0,27.7,0.1437,73.5,0.6365,32.716,-117.161,1
+GA0084,Georgia,Metro Atlanta,0.851,39762.0,suburban,9.8,25.7,0.1085,72.0,1.0114,33.749,-84.388,0
+GA0259,Georgia,Coastal Savannah,0.81,45505.0,rural,8.4,22.3,0.0586,87.7,0.6365,32.083,-81.099,0
+CA0132,California,San Diego County,1.077,57960.0,urban,13.2,18.0,0.0927,81.8,0.6365,32.716,-117.161,2
+GA0285,Georgia,North Georgia,0.641,38818.0,rural,6.6,26.0,0.067,79.4,0.4506,34.296,-83.824,0
+CA0275,California,Bay Area,1.406,57619.0,urban,14.2,19.3,0.1953,75.9,1.0986,37.774,-122.419,1
+CA0046,California,LA Metro,1.584,62391.0,rural,8.4,20.0,0.2055,68.6,0.6931,34.052,-118.243,3
+CA0035,California,Central Valley,1.113,53572.0,suburban,10.5,20.3,0.1202,77.8,0.8676,36.737,-119.787,0
+CA0166,California,San Diego County,1.394,53713.0,suburban,11.1,18.1,0.121,67.6,0.8676,32.716,-117.161,1
+GA0217,Georgia,South Georgia,0.931,50524.0,urban,11.0,24.5,0.0862,74.7,0.4506,31.2,-83.5,0
+CA0036,California,Central Valley,1.37,59978.0,urban,10.0,21.9,0.2341,85.0,1.3297,36.737,-119.787,3
+CA0089,California,LA Metro,1.286,62845.0,urban,15.1,21.9,0.1704,85.4,1.0114,34.052,-118.243,2
+GA0267,Georgia,South Georgia,0.914,52174.0,urban,16.2,17.5,0.0728,81.9,0.6365,31.2,-83.5,2
+GA0052,Georgia,North Georgia,0.839,37922.0,rural,4.6,25.3,0.1753,63.8,0.4506,34.296,-83.824,3
+GA0187,Georgia,North Georgia,0.983,50085.0,suburban,11.9,18.3,0.2351,72.5,1.0114,34.296,-83.824,3
+CA0173,California,Central Valley,1.222,62502.0,rural,3.8,13.4,0.1028,68.9,0.6365,36.737,-119.787,1
+GA0139,Georgia,Metro Atlanta,0.914,45330.0,rural,8.4,16.8,0.0636,85.2,0.6931,33.749,-84.388,0
+CA0139,California,Bay Area,1.217,66736.0,urban,10.1,13.7,0.0543,72.8,0.6931,37.774,-122.419,1
+GA0086,Georgia,Metro Atlanta,0.849,41770.0,suburban,8.2,19.7,0.0884,84.5,0.6365,33.749,-84.388,0
+CA0286,California,Sacramento Region,1.338,64413.0,rural,5.7,23.9,0.0749,79.3,0.4506,38.581,-121.494,1
+CA0278,California,Sacramento Region,1.253,72462.0,suburban,12.9,20.1,0.0471,73.7,0.6365,38.581,-121.494,1
+CA0104,California,Bay Area,1.135,54837.0,suburban,12.2,14.8,0.146,82.2,1.0114,37.774,-122.419,2
+GA0028,Georgia,Metro Atlanta,0.845,50812.0,rural,2.0,24.0,0.0618,68.7,0.8676,33.749,-84.388,0
+CA0247,California,San Diego County,1.254,68329.0,urban,11.5,16.9,0.0737,73.8,0.4506,32.716,-117.161,1
+GA0131,Georgia,North Georgia,0.832,42050.0,rural,11.3,22.9,0.111,65.8,0.8676,34.296,-83.824,0
+CA0179,California,Sacramento Region,1.316,62302.0,suburban,8.8,21.4,0.0856,84.1,1.0114,38.581,-121.494,2
+GA0170,Georgia,North Georgia,0.726,44468.0,suburban,16.8,16.8,0.068,82.7,0.4506,34.296,-83.824,2
+CA0115,California,LA Metro,1.191,71026.0,urban,17.1,18.3,0.039,81.9,0.4506,34.052,-118.243,2
+CA0045,California,Central Valley,0.901,72732.0,rural,5.6,27.5,0.0945,82.6,1.0114,36.737,-119.787,1
+CA0099,California,Sacramento Region,1.104,58890.0,suburban,12.7,11.3,0.1159,93.0,1.0986,38.581,-121.494,2
+GA0030,Georgia,South Georgia,0.867,50368.0,urban,10.6,17.7,0.0721,76.9,0.4506,31.2,-83.5,0
+CA0198,California,Bay Area,1.2,53713.0,suburban,14.3,18.0,0.1221,73.7,0.6365,37.774,-122.419,2
+CA0147,California,Central Valley,1.332,51970.0,suburban,11.5,23.6,0.2619,75.2,0.8676,36.737,-119.787,3
+GA0280,Georgia,Central Georgia,0.862,35310.0,rural,10.2,16.5,0.151,83.7,0.6931,32.54,-82.91,0
+GA0225,Georgia,Central Georgia,0.926,62190.0,urban,7.7,19.3,0.0311,78.4,0.0,32.54,-82.91,1
+CA0200,California,Sacramento Region,1.12,53173.0,rural,3.4,28.8,0.1837,72.9,1.0114,38.581,-121.494,3
+GA0226,Georgia,South Georgia,0.87,39472.0,rural,10.7,18.2,0.1278,67.3,0.6365,31.2,-83.5,0
