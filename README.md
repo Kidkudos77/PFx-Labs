@@ -8,12 +8,32 @@ Each lab runs **1:30 – 4:00 PM (2.5 hours)** and builds directly on the one be
 
 ## What Is "Vibe Coding"?
 
-Vibe coding means describing what you want to build in plain English and working with an AI assistant step by step — instead of writing every line of code yourself. You stay in charge: you decide what to build, check whether the output makes sense, and speak up when something looks off.
+Vibe coding means describing what you want to build in plain English and working with an AI assistant step by step — instead of writing every line of code yourself. You stay in charge: you decide what to build and ask for help understanding the code before running it.
 
 Supported tools:
 - **Kiro AI** (this IDE)
 - Google Gemini inside Google Colab
 - Any other AI coding tool approved by your instructor
+
+---
+
+## Tech Stack
+
+This project uses the following technologies:
+
+- **Python (84%)** — Core data science, machine learning, and analysis
+  - `scikit-learn` — Logistic Regression, Random Forest, K-Means clustering, SelectKBest
+  - `pandas` — Data manipulation and analysis
+  - `numpy` — Numerical computations
+  - `matplotlib` & `plotly` — Data visualization
+  - `folium` — Interactive mapping
+  - `scikit-learn.metrics` — Model evaluation (accuracy, precision, recall, MSE)
+
+- **HTML (16%)** — Interactive web components and dashboard visualizations
+
+- **GitHub Actions** — CI/CD pipeline for Python linting (flake8) and testing (pytest)
+
+- **Conda** — Python package management and environment handling
 
 ---
 
@@ -31,12 +51,25 @@ Supported tools:
 
 ```
 PFx Labs/
-├── Lab 1/          # Prediction tool, cleaned data, entropy scores
-├── Lab 2/          # Feature rankings, neural network, clusters, map
-├── Lab 3/          # Redesigned schema, check_schema_equity() tool
+├── Lab 1/                    # Prediction tool, cleaned data, entropy scores
+├── Lab 2/                    # Feature rankings, neural network, clusters, map (Georgia data)
+├── Lab 3/                    # Redesigned schema, check_schema_equity() tool (Georgia data)
+├── CA Labs/                  # California-based labs (Labs 1-3)
+├── GA vs CA/                 # Comparative analysis report
+├── Teacher Labs/             # Teacher turnover/salary analysis + dashboard
+├── .github/workflows/        # CI/CD configuration (flake8, pytest)
 ├── .gitignore
 └── README.md
 ```
+
+---
+
+## Recent Updates (July 2026)
+
+- **Added Teacher Labs** — Explore teacher salary and turnover equity using pivot tables and interactive dashboards
+- **Added California labs** — Extended analysis to compare educational equity across different states
+- **Added comparative analysis** — GA vs CA report examining regional differences
+- **Added CI/CD pipeline** — GitHub Actions workflows for automated linting and testing
 
 ---
 
@@ -92,7 +125,7 @@ Key steps:
 
 ## Privacy Notice
 
-**No real student records are used.** Every dataset is synthetically generated to resemble the patterns described in the source research papers. Students practice safely without accessing anyone's private information.
+**No real student records are used.** Every dataset is synthetically generated to resemble the patterns described in the source research papers. Students practice safely without accessing anyone's personal information.
 
 ---
 
